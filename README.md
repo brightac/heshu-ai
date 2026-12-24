@@ -1,5 +1,8 @@
 # 贺叔 AI
 
+> 作者：贺叔（He Li），公众号「贺叔AI」，个人网站 [1x48.com](https://1x48.com)。
+> By He Li (贺叔AI) — [1x48.com](https://1x48.com)
+
 贺叔 AI 的中英文个人网站：AI 装备实测、真实工作流、产品与 Torchcast.AI 创业介绍。
 
 ## 本地运行
